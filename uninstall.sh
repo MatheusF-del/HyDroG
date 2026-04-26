@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 set -e
 
-THEME_NAME="matheus-grub-theme"
+THEME_NAME="HyDroG"
 THEME_DEST="/boot/grub/themes/$THEME_NAME"
 GRUB_DEFAULT="/etc/default/grub"
-BACKUP="/etc/default/grub.backup-matheus-theme"
+BACKUP="/etc/default/grub.backup-HyDroG"
 
 echo "[1/4] Removendo pasta do tema..."
 

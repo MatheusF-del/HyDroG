@@ -1,0 +1,17 @@
+# Arquivos temporários
+*.tmp
+*.bak
+*.old
+*~
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Backups locais do GRUB
+grub.cfg
+grub.backup*
+*.backup
+
+# Logs
+*.log
